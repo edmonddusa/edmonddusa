@@ -17,8 +17,10 @@ website. React and Vite, pre-rendered in 7 languages, with technical SEO,
 WebGL graphics and deployment by GitHub Actions.
 [Live site](https://holoptic.org)
 
-**Private AI infrastructure**: self-hosted LLM inference on an AMD Ryzen
-AI Max+ 395 with 128 GB unified memory, running Fedora, ROCm and llama.cpp.
+**[strix-halo-tools](https://github.com/edmonddusa/strix-halo-tools)**:
+private AI infrastructure. Self-hosted LLM inference on an AMD Ryzen AI
+Max+ 395 with 128 GB unified memory, running Fedora Kinoite, ROCm and
+llama.cpp in podman, behind an nginx reverse proxy with HTTPS.
 
 ## Currently exploring
 

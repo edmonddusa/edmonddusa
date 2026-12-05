@@ -1,77 +1,32 @@
-
 # Edmond Dusa
 
-**Senior Software Engineer · Architecture · Cloud Infrastructure · Private AI**
+**Senior Software Engineer & Architect · Founder of [Holoptic](https://holoptic.org)**
 
-Independent engineering consultant with over 26 years of professional
-software development experience and an MSc in Computer Science from
-KTH Royal Institute of Technology, Stockholm.
+Independent engineering consultant in Budapest, Hungary. 26+ years of
+building and running business-critical systems. MSc in Computer Science
+from KTH Royal Institute of Technology, Stockholm.
 
-Based in Budapest, Hungary. European roots, international perspective.
+**I work with:** Java · Kotlin · Rust · TypeScript · Spring Boot · React ·
+PostgreSQL · Oracle · AWS · Azure · Google Cloud · Kubernetes · Terraform ·
+self-hosted AI
 
-## Engineering Expertise
+## Selected projects
 
-### Software Engineering
-- Java, Kotlin, Rust, TypeScript, JavaScript and Node.js
-- Spring Boot, React and modern web technologies
-- Distributed systems and microservice architectures
-- API design, system integration and legacy modernisation
+**[holoptic](https://github.com/edmonddusa/holoptic)**: the Holoptic
+website. React and Vite, pre-rendered in 7 languages, with technical SEO,
+WebGL graphics and deployment by GitHub Actions.
+[Live site](https://holoptic.org)
 
-### Cloud & Infrastructure
-- AWS, Microsoft Azure and Google Cloud
-- Docker, Podman, Kubernetes and Terraform
-- CI/CD, infrastructure automation and observability
-- Secure, scalable and maintainable infrastructure
+**Private AI infrastructure**: self-hosted LLM inference on an AMD Ryzen
+AI Max+ 395 with 128 GB unified memory, running Fedora, ROCm and llama.cpp.
 
-### Database Engineering
-- PostgreSQL, Oracle, Microsoft SQL Server and MySQL
-- Database architecture and performance optimisation
-- Data modelling and enterprise system integration
+## Currently exploring
 
-### Artificial Intelligence
-- Private and self-hosted AI infrastructure
-- Local large language model deployment
-- GPU-accelerated inference with llama.cpp and ROCm
-- AI-assisted software engineering
-- Exploring Model Context Protocol (MCP) integration
+Model Context Protocol (MCP) · Rust backend services · local inference
+performance
 
-## Current Engineering Interests
+---
 
-- Private AI systems and local inference
-- Model Context Protocol (MCP)
-- Rust-based backend and cloud services
-- Modernisation of enterprise software architectures
-- Performance-oriented infrastructure
-
-## Selected Projects
-
-### Holoptic
-
-Independent engineering consultancy focused on software engineering,
-cloud infrastructure, database engineering and private AI systems.
-
-The website demonstrates custom static generation, multilingual
-architecture, automated deployment, technical SEO and WebGL graphics.
-
-[Website](https://holoptic.org) · [Source code](https://github.com/edmonddusa/holoptic)
-
-### Private AI Infrastructure
-
-Self-hosted AI environment built around AMD Ryzen AI Max+ 395,
-128 GB unified memory, Fedora Linux, ROCm and llama.cpp.
-
-Designed to run large language models locally, with an emphasis
-on privacy, performance and infrastructure independence.
-
-## Engineering Philosophy
-
-> Independent thinking. Engineering discipline.
->
-> Technology is a means. Reliability is the goal.
-
-## Professional Engagement
-
-Available for international B2B consulting and remote engineering
-assignments.
-
-[Holoptic](https://holoptic.org)
+Available for international B2B consulting and remote engineering work:
+[holoptic.org](https://holoptic.org) ·
+[LinkedIn](https://www.linkedin.com/in/edmonddusa/)
